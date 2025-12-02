@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-12-02T11:29:55.409952400Z</date>
+  <millis>1764674995409</millis>
+  <nanos>952400</nanos>
+  <sequence>0</sequence>
+  <logger>Loggers1.MainLoggerBasic</logger>
+  <level>INFO</level>
+  <class>Loggers1.MainLoggerBasic</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Se calculan los números 3 y 4, suma</message>
+</record>
+<record>
+  <date>2025-12-02T11:29:55.423477100Z</date>
+  <millis>1764674995423</millis>
+  <nanos>477100</nanos>
+  <sequence>1</sequence>
+  <logger>Loggers1.MainLoggerBasic</logger>
+  <level>INFO</level>
+  <class>Loggers1.MainLoggerBasic</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Se ha calculado la suma y es: 7.0</message>
+</record>
+<record>
+  <date>2025-12-02T11:29:55.425118400Z</date>
+  <millis>1764674995425</millis>
+  <nanos>118400</nanos>
+  <sequence>2</sequence>
+  <logger>Loggers1.MainLoggerBasic</logger>
+  <level>INFO</level>
+  <class>Loggers1.MainLoggerBasic</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Se van a calcular 5 menos 2</message>
+</record>
+<record>
+  <date>2025-12-02T11:29:55.426126500Z</date>
+  <millis>1764674995426</millis>
+  <nanos>126500</nanos>
+  <sequence>3</sequence>
+  <logger>Loggers1.MainLoggerBasic</logger>
+  <level>INFO</level>
+  <class>Loggers1.MainLoggerBasic</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Se han calculado y es de: 3.0</message>
+</record>
+<record>
+  <date>2025-12-02T11:29:55.426126500Z</date>
+  <millis>1764674995426</millis>
+  <nanos>126500</nanos>
+  <sequence>4</sequence>
+  <logger>Loggers1.MainLoggerBasic</logger>
+  <level>INFO</level>
+  <class>Loggers1.MainLoggerBasic</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Se van a calcular la munltiplicacion de 3 por 3</message>
+</record>
+<record>
+  <date>2025-12-02T11:29:55.426126500Z</date>
+  <millis>1764674995426</millis>
+  <nanos>126500</nanos>
+  <sequence>5</sequence>
+  <logger>Loggers1.MainLoggerBasic</logger>
+  <level>INFO</level>
+  <class>Loggers1.MainLoggerBasic</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Se han calculado y el resultado es de: 9.0</message>
+</record>
+<record>
+  <date>2025-12-02T11:29:55.430639600Z</date>
+  <millis>1764674995430</millis>
+  <nanos>639600</nanos>
+  <sequence>6</sequence>
+  <logger>Loggers1.MainLoggerBasic</logger>
+  <level>INFO</level>
+  <class>Loggers1.MainLoggerBasic</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Se van a calular la division de 9.0 y 3.0</message>
+</record>
+<record>
+  <date>2025-12-02T11:29:55.431647300Z</date>
+  <millis>1764674995431</millis>
+  <nanos>647300</nanos>
+  <sequence>7</sequence>
+  <logger>Loggers1.MainLoggerBasic</logger>
+  <level>INFO</level>
+  <class>Loggers1.MainLoggerBasic</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>El resultado es de: 3.0</message>
+</record>
+<record>
+  <date>2025-12-02T11:29:55.431647300Z</date>
+  <millis>1764674995431</millis>
+  <nanos>647300</nanos>
+  <sequence>8</sequence>
+  <logger>Loggers1.MainLoggerBasic</logger>
+  <level>INFO</level>
+  <class>Loggers1.MainLoggerBasic</class>
+  <method>main</method>
+  <thread>3</thread>
+  <message>Fin del programa</message>
+</record>
+</log>
